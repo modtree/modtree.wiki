@@ -35,8 +35,8 @@ class Data {
     timestamps: this.timestamps,
   });
   print() {
-    const data = this.export()
-    console.log(JSON.stringify(data, null, 2))
+    const data = this.export();
+    console.log(JSON.stringify(data, null, 2));
   }
   save() {
     const data = this.export();
@@ -46,5 +46,4 @@ class Data {
 
 const data = new Data(config.source);
 
-data.print()
-data.save()
+data.save();

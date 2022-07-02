@@ -1,5 +1,6 @@
 {
   "title": "string",
+  "description": "string",
   "timestamps": [
     {
       "file": "path relative to project root",
@@ -7,6 +8,5 @@
       "action": "open",
       "date": "YYYY/MM/DD"
     }
-  ],
-  "description": "string"
+  ]
 }
