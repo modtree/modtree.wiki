@@ -4,6 +4,7 @@
 // imports
 const fs = require("fs");
 const path = require("path");
+const csv = require("csv-stringify");
 
 // fixed values
 const config = {
@@ -47,3 +48,10 @@ class Data {
 const data = new Data(config.source);
 
 data.save();
+
+csv.stringify(data.timestamps, { quote: true }, (err, records) => {
+  if (err) {
+    throw new Error(err);
+  }
+  console.log(records);
+});
