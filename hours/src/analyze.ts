@@ -1,0 +1,66 @@
+import fs from 'fs'
+import path from 'path'
+import csv from 'csv-stringify/sync'
+
+// fixed values
+const config = {
+  json: path.resolve(__dirname, 'khang.json'),
+  csv: path.resolve(__dirname, 'khang.csv'),
+}
+
+function parseJSON(filename: string) {
+  var buffer = fs.readFileSync(filename).toString()
+  return JSON.parse(buffer)
+}
+
+function stringifyCSV(data: RawData) {
+  var result = csv.stringify(data.timestamps, {
+    quote: true,
+    columns: ['action', 'date', 'time', 'file'],
+  })
+  return result
+}
+
+class Data {
+  schema: string
+  title: string
+  description: string
+  timestamps: Timestamp[]
+  targets: Record<DataType, string>
+
+  constructor(source: string) {
+    const data = parseJSON(source)
+    this.title = data.title
+    this.description = data.description
+    this.timestamps = data.timestamps
+    this.schema = data.schema
+    this.targets = config
+  }
+
+  export(): RawData {
+    return {
+      schema: this.schema,
+      title: this.title,
+      description: this.description,
+      timestamps: this.timestamps,
+    }
+  }
+
+  stringify(dataType: DataType) {
+    var data = this.export()
+    if (dataType === 'json') {
+      return JSON.stringify(data, null, 2)
+    }
+    if (dataType === 'csv') {
+      return stringifyCSV(data)
+    }
+  }
+
+  print(dataType: DataType) {
+    console.debug(this.stringify(dataType))
+  }
+
+  save(dataType: DataType) {
+    fs.writeFileSync(this.targets[dataType], this.stringify(dataType))
+  }
+}
