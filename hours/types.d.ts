@@ -1,5 +1,7 @@
 export type DataType = 'json' | 'csv'
 
+type Action = 'open' | 'write' | 'close'
+
 export type RawData = {
   schema: string
   title: string
@@ -8,7 +10,7 @@ export type RawData = {
 }
 
 export type Timestamp = {
-  action: 'open' | 'close'
+  action: Action
   time: string
   date: string
   file: string

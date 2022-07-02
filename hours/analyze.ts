@@ -22,6 +22,12 @@ function stringifyCSV(data: RawData) {
   return result
 }
 
+function sortByDate(a: Timestamp, b: Timestamp): number {
+  if (a.date < b.date) return -1
+  if (a.time < b.time) return -1
+  return 1
+}
+
 class Data {
   schema: string
   title: string
@@ -34,6 +40,7 @@ class Data {
     this.title = data.title
     this.description = data.description
     this.timestamps = data.timestamps
+    this.timestamps.sort(sortByDate)
     this.schema = data.schema
     this.targets = config
   }
@@ -67,5 +74,7 @@ class Data {
 }
 
 const data = new Data(config.json)
-data.print('json')
 data.print('csv')
+
+data.save('json')
+data.save('csv')
