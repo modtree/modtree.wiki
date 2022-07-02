@@ -2,5 +2,18 @@
   "schema": "./schema.json",
   "title": "Khang's modtree hours",
   "description": "Khang's modtree hours",
-  "timestamps": []
+  "timestamps": [
+    {
+      "date": "2022/07/02",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js",
+      "time": "22:17:04",
+      "action": "open"
+    },
+    {
+      "date": "2022/07/02",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js",
+      "time": "22:17:04",
+      "action": "close"
+    }
+  ]
 }
