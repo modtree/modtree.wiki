@@ -4,11 +4,12 @@
 // imports
 const fs = require("fs");
 const path = require("path");
-const csv = require("csv-stringify");
+const csv = require("csv-stringify/sync");
 
 // fixed values
 const config = {
-  source: path.resolve(__dirname, "khang.json"),
+  json: path.resolve(__dirname, "khang.json"),
+  csv: path.resolve(__dirname, "khang.csv"),
 };
 
 function parseJSON(filename) {
@@ -16,9 +17,18 @@ function parseJSON(filename) {
   return JSON.parse(buffer);
 }
 
-function writeJSON(filename, data) {
-  const contents = JSON.stringify(data, null, 2);
-  fs.writeFileSync(filename, contents);
+function stringifyCSV(data) {
+  const result = csv.stringify(
+    data.timestamps,
+    { quote: true, columns: ["action", "date", "time", "file"] },
+    (err, records) => {
+      if (err) {
+        throw new Error(err);
+      }
+      return records;
+    }
+  );
+  return result;
 }
 
 class Data {
@@ -35,27 +45,33 @@ class Data {
     description: this.description,
     timestamps: this.timestamps,
   });
-  print() {
-    const data = this.export();
-    console.log(JSON.stringify(data, null, 2));
+  check() {
+    return ["json", "csv"].includes(dataType);
   }
-  save() {
+  stringify(dataType) {
+    if (!this.check) return;
     const data = this.export();
-    writeJSON(config.source, data);
+    if (dataType === "json") {
+      return JSON.stringify(data, null, 2);
+    }
+    if (dataType === "csv") {
+      return stringifyCSV(data);
+    }
+  }
+  print(dataType) {
+    if (!this.check) return;
+    const output = this.stringify(dataType);
+    console.log(output);
+  }
+  save(dataType) {
+    if (!this.check) return;
+    const data = this.stringify(dataType);
+    fs.writeFileSync(config[dataType], data);
   }
 }
 
-const data = new Data(config.source);
+const data = new Data(config.json);
 
-data.save();
-
-csv.stringify(
-  data.timestamps,
-  { quote: true, columns: ["action", "date", "time", "file"] },
-  (err, records) => {
-    if (err) {
-      throw new Error(err);
-    }
-    console.log(records);
-  }
-);
+data.save("json");
+//
+// data.print("csv");

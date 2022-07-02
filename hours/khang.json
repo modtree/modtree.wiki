@@ -5,15 +5,33 @@
   "timestamps": [
     {
       "date": "2022/07/02",
-      "file": "/Users/khang/modtree/wiki/hours/analyze.js",
       "time": "22:17:04",
-      "action": "open"
+      "action": "open",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js"
+    },
+    {
+      "date": "2022/07/02",
+      "time": "22:17:04",
+      "action": "close",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js"
     },
     {
       "date": "2022/07/02",
       "file": "/Users/khang/modtree/wiki/hours/analyze.js",
-      "time": "22:17:04",
-      "action": "close"
+      "action": "open",
+      "time": "22:17:36"
+    },
+    {
+      "action": "close",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js",
+      "time": "22:17:42",
+      "date": "2022/07/02"
+    },
+    {
+      "date": "2022/07/02",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js",
+      "action": "open",
+      "time": "22:17:45"
     }
   ]
 }
