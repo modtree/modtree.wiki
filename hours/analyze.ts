@@ -1,23 +1,57 @@
 import fs from 'fs'
 import path from 'path'
 import { stringify } from 'csv-stringify/sync'
+import { parse } from 'csv-parse/sync'
 import type { RawData, Timestamp, DataType } from './types'
+import { hasTimestamp } from './utils/same-elements'
 
 // fixed values
 const config = {
   json: path.resolve(__dirname, 'khang.json'),
   csv: path.resolve(__dirname, 'khang.csv'),
+  columns: ['action', 'date', 'time', 'file'],
 }
 
-function parseJSON(filename: string) {
+function parseJSON(filename: string): RawData {
   const buffer = fs.readFileSync(filename).toString()
   return JSON.parse(buffer)
+}
+
+function parseCSV(filename: string): Timestamp[] {
+  const buffer = fs.readFileSync(filename).toString()
+  return parse(buffer, { columns: config.columns })
+}
+
+/**
+ * since JSON is unstable due to formatting issues, the single source
+ * of truth will be the CSV. However since it's easier to take
+ * scripted inputs from JSON, JSON will be the data getter, and CSV
+ * will be the persister.
+ */
+function retrieveData() {
+  /**
+   * read both JSON and CSV
+   */
+  const json = parseJSON(config.json)
+  const csvTimestamps = parseCSV(config.csv)
+  json.timestamps.forEach((ts) => {
+    if (!hasTimestamp(csvTimestamps, ts)) {
+      csvTimestamps.push(ts)
+    }
+  })
+  return new Data({
+    ...json,
+    timestamps: csvTimestamps,
+  })
+  /**
+   * add new records from JSON to CSV
+   */
 }
 
 function stringifyCSV(data: RawData) {
   const result = stringify(data.timestamps, {
     quote: true,
-    columns: ['action', 'date', 'time', 'file'],
+    columns: config.columns,
   })
   return result
 }
@@ -35,8 +69,7 @@ class Data {
   timestamps: Timestamp[]
   targets: Record<DataType, string>
 
-  constructor(source: string) {
-    const data = parseJSON(source)
+  constructor(data: RawData) {
     this.title = data.title
     this.description = data.description
     this.timestamps = data.timestamps
@@ -83,8 +116,10 @@ class Data {
   }
 }
 
-const data = new Data(config.json)
+const data = retrieveData()
 data.summarize()
 
 data.save('json')
 data.save('csv')
+
+retrieveData()

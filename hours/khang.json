@@ -1,1 +1,1207 @@
-{"schema":".\/schema.json","title":"Khang's modtree hours","timestamps":[{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.js","action":"close","date":"2022\/07\/02","time":"22:17:04"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.js","action":"open","date":"2022\/07\/02","time":"22:17:04"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.js","action":"open","date":"2022\/07\/02","time":"22:17:36"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.js","action":"close","date":"2022\/07\/02","time":"22:17:42"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.js","action":"open","date":"2022\/07\/02","time":"22:17:45"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:30:10"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"open","date":"2022\/07\/02","time":"22:30:40"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.","action":"open","date":"2022\/07\/02","time":"22:31:13"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.","action":"close","date":"2022\/07\/02","time":"22:31:14"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:31:15"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"close","date":"2022\/07\/02","time":"22:31:48"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:31:48"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:31:56"},{"file":"\/Users\/khang\/modtree\/red\/tsconfig.base.json","action":"open","date":"2022\/07\/02","time":"22:32:14"},{"file":"\/Users\/khang\/modtree\/red\/tsconfig.base.json","action":"close","date":"2022\/07\/02","time":"22:32:17"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:32:21"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:32:32"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:32:36"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:32:46"},{"file":"\/Users\/khang\/modtree\/red\/libs\/utils\/tsconfig.","action":"open","date":"2022\/07\/02","time":"22:33:06"},{"file":"\/Users\/khang\/modtree\/red\/libs\/utils\/tsconfig.","action":"close","date":"2022\/07\/02","time":"22:33:07"},{"file":"\/Users\/khang\/modtree\/red\/libs\/utils\/tsconfig.j","action":"close","date":"2022\/07\/02","time":"22:33:08"},{"file":"\/Users\/khang\/modtree\/red\/libs\/utils\/tsconfig.j","action":"open","date":"2022\/07\/02","time":"22:33:08"},{"file":"\/Users\/khang\/modtree\/red\/libs\/utils\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:33:09"},{"file":"\/Users\/khang\/modtree\/red\/libs\/utils\/tsconfig.lib.json","action":"open","date":"2022\/07\/02","time":"22:33:17"},{"file":"\/Users\/khang\/modtree\/red\/libs\/utils\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:33:22"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:33:27"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:34:03"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"open","date":"2022\/07\/02","time":"22:34:20"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"close","date":"2022\/07\/02","time":"22:34:31"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:34:32"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"close","date":"2022\/07\/02","time":"22:34:36"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:34:37"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:35:00"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"close","date":"2022\/07\/02","time":"22:35:00"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:35:11"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:35:17"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:35:28"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"close","date":"2022\/07\/02","time":"22:35:29"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:35:31"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"close","date":"2022\/07\/02","time":"22:35:32"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:35:35"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/index.ts","action":"open","date":"2022\/07\/02","time":"22:36:44"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"open","date":"2022\/07\/02","time":"22:37:01"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/index.ts","action":"open","date":"2022\/07\/02","time":"22:37:35"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.bak","action":"open","date":"2022\/07\/02","time":"22:37:36"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/index.ts","action":"open","date":"2022\/07\/02","time":"22:37:36"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/index.ts","action":"open","date":"2022\/07\/02","time":"22:37:39"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.bak","action":"open","date":"2022\/07\/02","time":"22:37:39"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/index.ts","action":"close","date":"2022\/07\/02","time":"22:37:54"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/index.ts","action":"close","date":"2022\/07\/02","time":"22:37:59"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/dist\/analyze.js","action":"open","date":"2022\/07\/02","time":"22:38:06"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/dist\/analyze.js","action":"close","date":"2022\/07\/02","time":"22:38:07"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/.gitignore","action":"open","date":"2022\/07\/02","time":"22:38:09"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:38:25"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:42:05"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"open","date":"2022\/07\/02","time":"22:44:12"},{"file":"\/Users\/khang\/modtree\/red\/.prettierrc","action":"open","date":"2022\/07\/02","time":"22:44:25"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:44:35"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:44:36"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.d.ts","action":"open","date":"2022\/07\/02","time":"22:44:50"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:44:51"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.d.ts","action":"open","date":"2022\/07\/02","time":"22:44:51"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.d.ts","action":"open","date":"2022\/07\/02","time":"22:44:56"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:44:56"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:44:58"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.d.ts","action":"open","date":"2022\/07\/02","time":"22:44:58"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:45:02"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:45:22"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:45:39"},{"file":"\/Users\/khang\/modtree\/red\/.prettierrc","action":"close","date":"2022\/07\/02","time":"22:45:42"},{"file":"\/Users\/khang\/modtree\/red\/tsconfig.base.json","action":"open","date":"2022\/07\/02","time":"22:45:43"},{"file":"\/Users\/khang\/modtree\/red\/libs\/utils\/tsconfig.json","action":"close","date":"2022\/07\/02","time":"22:46:15"},{"file":"\/Users\/khang\/modtree\/red\/tsconfig.base.json","action":"close","date":"2022\/07\/02","time":"22:46:17"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:46:29"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:46:42"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:46:48"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:47:41"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/types.d.ts","action":"open","date":"2022\/07\/02","time":"22:47:41"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:48:57"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:49:09"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:49:11"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/.gitignore","action":"open","date":"2022\/07\/02","time":"22:50:08"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:50:48"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:50:48"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:51:29"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:51:43"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/types.d.ts","action":"open","date":"2022\/07\/02","time":"22:51:43"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/index.ts","action":"open","date":"2022\/07\/02","time":"22:52:25"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/index.ts","action":"close","date":"2022\/07\/02","time":"22:52:27"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"open","date":"2022\/07\/02","time":"22:52:29"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/tsconfig.json","action":"open","date":"2022\/07\/02","time":"22:52:40"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"open","date":"2022\/07\/02","time":"22:52:40"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"open","date":"2022\/07\/02","time":"22:53:08"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/index.ts","action":"open","date":"2022\/07\/02","time":"22:53:27"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:53:35"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:53:59"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/types.ts","action":"open","date":"2022\/07\/02","time":"22:54:05"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:54:14"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/types.ts","action":"open","date":"2022\/07\/02","time":"22:54:14"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:54:24"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"open","date":"2022\/07\/02","time":"22:54:39"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:54:51"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/src\/analyze.ts","action":"close","date":"2022\/07\/02","time":"22:54:55"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json","action":"open","date":"2022\/07\/02","time":"22:55:03"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:55:17"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/node_modules\/csv-stringify\/dist\/esm\/sync.d.ts","action":"open","date":"2022\/07\/02","time":"22:55:45"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:55:47"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"22:57:22"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"23:00:21"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"close","date":"2022\/07\/02","time":"23:00:23"},{"file":"\/Users\/khang\/dots\/nvim\/.config\/nvim\/lua\/modtree.lua","action":"open","date":"2022\/07\/02","time":"23:00:52"},{"file":"\/usr\/local\/share\/nvim\/runtime\/doc\/autocmd.txt","action":"open","date":"2022\/07\/02","time":"23:00:57"},{"file":"\/Users\/khang\/dots\/nvim\/.config\/nvim\/lua\/modtree.lua","action":"open","date":"2022\/07\/02","time":"23:01:01"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"23:01:21"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"write","date":"2022\/07\/02","time":"23:01:24"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"write","date":"2022\/07\/02","time":"23:01:25"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"write","date":"2022\/07\/02","time":"23:01:40"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/types.d.ts","action":"open","date":"2022\/07\/02","time":"23:01:50"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/types.d.ts","action":"write","date":"2022\/07\/02","time":"23:02:15"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/khang.csv","action":"open","date":"2022\/07\/02","time":"23:02:28"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"open","date":"2022\/07\/02","time":"23:02:37"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","date":"2022\/07\/02","action":"write","time":"23:02:39"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"write","date":"2022\/07\/02","time":"23:03:25"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","date":"2022\/07\/02","action":"write","time":"23:03:26"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"write","date":"2022\/07\/02","time":"23:03:57"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","date":"2022\/07\/02","action":"write","time":"23:04:03"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"write","date":"2022\/07\/02","time":"23:05:19"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","date":"2022\/07\/02","action":"write","time":"23:05:28"},{"file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.ts","action":"write","date":"2022\/07\/02","time":"23:05:40"}],"description":"Khang's modtree hours"}
+{
+  "schema": "./schema.json",
+  "title": "Khang's modtree hours",
+  "description": "Khang's modtree hours",
+  "timestamps": [
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:17:04",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:17:04",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:17:36",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:17:42",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:17:45",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.js"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:30:10",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:30:40",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:31:13",
+      "file": "/Users/khang/modtree/wiki/hours/analyze."
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:31:14",
+      "file": "/Users/khang/modtree/wiki/hours/analyze."
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:31:15",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:31:48",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:31:48",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:31:56",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:32:14",
+      "file": "/Users/khang/modtree/red/tsconfig.base.json"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:32:17",
+      "file": "/Users/khang/modtree/red/tsconfig.base.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:32:21",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:32:32",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:32:36",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:32:46",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:33:06",
+      "file": "/Users/khang/modtree/red/libs/utils/tsconfig."
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:33:07",
+      "file": "/Users/khang/modtree/red/libs/utils/tsconfig."
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:33:08",
+      "file": "/Users/khang/modtree/red/libs/utils/tsconfig.j"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:33:08",
+      "file": "/Users/khang/modtree/red/libs/utils/tsconfig.j"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:33:09",
+      "file": "/Users/khang/modtree/red/libs/utils/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:33:17",
+      "file": "/Users/khang/modtree/red/libs/utils/tsconfig.lib.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:33:22",
+      "file": "/Users/khang/modtree/red/libs/utils/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:33:27",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:34:03",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:34:20",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:34:31",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:34:32",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:34:36",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:34:37",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:35:00",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:35:00",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:35:11",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:35:17",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:35:28",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:35:29",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:35:31",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:35:32",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:35:35",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:36:44",
+      "file": "/Users/khang/modtree/wiki/hours/src/index.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:37:01",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:37:35",
+      "file": "/Users/khang/modtree/wiki/hours/src/index.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:37:36",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.bak"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:37:36",
+      "file": "/Users/khang/modtree/wiki/hours/src/index.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:37:39",
+      "file": "/Users/khang/modtree/wiki/hours/src/index.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:37:39",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.bak"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:37:54",
+      "file": "/Users/khang/modtree/wiki/hours/src/index.ts"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:37:59",
+      "file": "/Users/khang/modtree/wiki/hours/src/index.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:38:06",
+      "file": "/Users/khang/modtree/wiki/hours/dist/analyze.js"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:38:07",
+      "file": "/Users/khang/modtree/wiki/hours/dist/analyze.js"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:38:09",
+      "file": "/Users/khang/modtree/wiki/hours/.gitignore"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:38:25",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:42:05",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:12",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:25",
+      "file": "/Users/khang/modtree/red/.prettierrc"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:35",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:36",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:50",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.d.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:51",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:51",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.d.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:56",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.d.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:56",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:58",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:44:58",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.d.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:45:02",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:45:22",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:45:39",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:45:42",
+      "file": "/Users/khang/modtree/red/.prettierrc"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:45:43",
+      "file": "/Users/khang/modtree/red/tsconfig.base.json"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:46:15",
+      "file": "/Users/khang/modtree/red/libs/utils/tsconfig.json"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:46:17",
+      "file": "/Users/khang/modtree/red/tsconfig.base.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:46:29",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:46:42",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:46:48",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:47:41",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:47:41",
+      "file": "/Users/khang/modtree/wiki/hours/types.d.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:48:57",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:49:09",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:49:11",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:50:08",
+      "file": "/Users/khang/modtree/wiki/hours/.gitignore"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:50:48",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:50:48",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:51:29",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:51:43",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:51:43",
+      "file": "/Users/khang/modtree/wiki/hours/src/types.d.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:52:25",
+      "file": "/Users/khang/modtree/wiki/hours/src/index.ts"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:52:27",
+      "file": "/Users/khang/modtree/wiki/hours/src/index.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:52:29",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:52:40",
+      "file": "/Users/khang/modtree/wiki/hours/tsconfig.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:52:40",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:53:08",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:53:27",
+      "file": "/Users/khang/modtree/wiki/hours/src/index.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:53:35",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:53:59",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:54:05",
+      "file": "/Users/khang/modtree/wiki/hours/src/types.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:54:14",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:54:14",
+      "file": "/Users/khang/modtree/wiki/hours/src/types.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:54:24",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:54:39",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:54:51",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "22:54:55",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:55:03",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:55:17",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:55:45",
+      "file": "/Users/khang/modtree/wiki/hours/node_modules/csv-stringify/dist/esm/sync.d.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:55:47",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "22:57:22",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:00:21",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "close",
+      "date": "2022/07/02",
+      "time": "23:00:23",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:00:52",
+      "file": "/Users/khang/dots/nvim/.config/nvim/lua/modtree.lua"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:00:57",
+      "file": "/usr/local/share/nvim/runtime/doc/autocmd.txt"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:01:01",
+      "file": "/Users/khang/dots/nvim/.config/nvim/lua/modtree.lua"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:01:21",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:01:24",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:01:25",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:01:40",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:01:50",
+      "file": "/Users/khang/modtree/wiki/hours/types.d.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:02:15",
+      "file": "/Users/khang/modtree/wiki/hours/types.d.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:02:28",
+      "file": "/Users/khang/modtree/wiki/hours/khang.csv"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:02:37",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:02:39",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:03:25",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:03:26",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:03:57",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:04:03",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:05:19",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:05:28",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:05:40",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:05:49",
+      "file": "/Users/khang/modtree/wiki/hours/khang."
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:05:55",
+      "file": "/Users/khang/modtree/wiki/hours/khang.csv"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:08:01",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:08:25",
+      "file": "/Users/khang/modtree/wiki/hours/khang."
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:08:30",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:08:58",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:09:03",
+      "file": "/Users/khang/modtree/wiki/hours/package.json"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:09:13",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "open",
+      "date": "2022/07/02",
+      "time": "23:09:54",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:09:56",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:10:02",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:10:04",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:10:09",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:10:14",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:10:15",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:11:34",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:11:43",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:11:51",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:12:03",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:12:14",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:13:18",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:13:31",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:13:32",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:13:38",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:13:42",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:13:59",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:14:51",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:15:08",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:15:11",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:15:39",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:15:41",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:15:55",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:16:06",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:16:10",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:16:20",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:16:21",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:16:35",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:16:39",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:16:52",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "action": "write",
+      "date": "2022/07/02",
+      "time": "23:16:52",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts"
+    },
+    {
+      "time": "23:17:55",
+      "file": "/Users/khang/modtree/red/libs/test-env/src/matchers/arrayDeepEqual.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:19:41",
+      "action": "write",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:19:50",
+      "action": "open",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:00",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:05",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:05",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:18",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:18",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:20",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:20",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:23",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:24",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:24",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:33",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:37",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:37",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:39",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:20:50",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:21:51",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:21:54",
+      "file": "/Users/khang/modtree/wiki/hours/utils/same-elements.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:21:54",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:21:56",
+      "file": "/Users/khang/modtree/wiki/hours/src/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:21:56",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:21:57",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "open",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:22:05",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:22:36",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:23:05",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:23:23",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:23:32",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    },
+    {
+      "time": "23:23:36",
+      "file": "/Users/khang/modtree/wiki/hours/analyze.ts",
+      "action": "write",
+      "date": "2022/07/02"
+    }
+  ]
+}
