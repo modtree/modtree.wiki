@@ -10,12 +10,12 @@ const config = {
 }
 
 function parseJSON(filename: string) {
-  var buffer = fs.readFileSync(filename).toString()
+  const buffer = fs.readFileSync(filename).toString()
   return JSON.parse(buffer)
 }
 
 function stringifyCSV(data: RawData) {
-  var result = stringify(data.timestamps, {
+  const result = stringify(data.timestamps, {
     quote: true,
     columns: ['action', 'date', 'time', 'file'],
   })
@@ -55,13 +55,23 @@ class Data {
   }
 
   stringify(dataType: DataType) {
-    var data = this.export()
+    const data = this.export()
     if (dataType === 'json') {
       return JSON.stringify(data, null, 2)
     }
     if (dataType === 'csv') {
       return stringifyCSV(data)
     }
+  }
+
+  summarize() {
+    const length = this.timestamps.length
+    const recents = this.timestamps.slice(length - 10, length)
+    const lines = stringifyCSV({
+      ...this,
+      timestamps: recents,
+    })
+    console.debug(lines)
   }
 
   print(dataType: DataType) {
@@ -74,7 +84,7 @@ class Data {
 }
 
 const data = new Data(config.json)
-data.print('csv')
+data.summarize()
 
 data.save('json')
 data.save('csv')
