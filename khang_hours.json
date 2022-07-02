@@ -1,4 +1,22 @@
 {
+  "schema": {
+    "title": "string",
+    "description": "string",
+    "files": [
+      {
+        "filename": "path relative to project root",
+        "opened": "array of timestamp strings",
+        "closed": "array of timestamp strings"
+      }
+    ]
+  },
   "title": "Khang's modtree hours",
-  "description": "because life's to short to log hours manually"
+  "description": "because life's to short to log hours manually",
+  "files": [
+    {
+      "filename": "debug",
+      "opened": ["1"],
+      "closed": ["1"]
+    }
+  ]
 }
