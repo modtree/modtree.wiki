@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import csv from 'csv-stringify/sync'
+import type { RawData, Timestamp, DataType } from './types'
 
 // fixed values
 const config = {
@@ -64,3 +65,5 @@ class Data {
     fs.writeFileSync(this.targets[dataType], this.stringify(dataType))
   }
 }
+
+const data = new Data(config.json)

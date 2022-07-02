@@ -1,11 +1,13 @@
-type DataType = 'json' | 'csv'
-type RawData = {
+export type DataType = 'json' | 'csv'
+
+export type RawData = {
   schema: string
   title: string
   description: string
   timestamps: Timestamp[]
 }
-type Timestamp = {
+
+export type Timestamp = {
   action: 'open' | 'close'
   time: string
   date: string
