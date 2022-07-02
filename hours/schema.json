@@ -1,0 +1,12 @@
+{
+  "title": "string",
+  "timestamps": [
+    {
+      "file": "path relative to project root",
+      "time": "HH:MM:SS",
+      "action": "open",
+      "date": "YYYY/MM/DD"
+    }
+  ],
+  "description": "string"
+}
