@@ -1,0 +1,9 @@
+{
+  "name": "hours",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "csv-stringify": "^6.1.3"
+  }
+}

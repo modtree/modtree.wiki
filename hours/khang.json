@@ -1,13 +1,1 @@
-{
-  "schema": "./schema.json",
-  "title": "Khang's modtree hours",
-  "description": "Khang's modtree hours",
-  "timestamps": [
-    {
-      "action": "open",
-      "date": "2022/07/02",
-      "file": "/Users/khang/modtree/wiki/hours/analyze.js",
-      "time": "22:01:39"
-    }
-  ]
-}
+{"title":"Khang's modtree hours","schema":".\/schema.json","timestamps":[{"action":"open","date":"2022\/07\/02","time":"22:01:39","file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.js"},{"action":"open","date":"2022\/07\/02","time":"22:02:30","file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json"},{"action":"open","date":"2022\/07\/02","time":"22:03:10","file":"\/Users\/khang\/modtree\/wiki\/hours\/analyze.js"},{"action":"open","date":"2022\/07\/02","time":"22:04:01","file":"\/Users\/khang\/modtree\/wiki\/hours\/package.json"},{"action":"open","date":"2022\/07\/02","time":"22:04:08","file":"\/Users\/khang\/modtree\/wiki\/hours\/.gitignore"}],"description":"Khang's modtree hours"}
