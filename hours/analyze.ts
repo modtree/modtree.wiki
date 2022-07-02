@@ -1,6 +1,6 @@
 import fs from 'fs'
 import path from 'path'
-import csv from 'csv-stringify/sync'
+import { stringify } from 'csv-stringify/sync'
 import type { RawData, Timestamp, DataType } from './types'
 
 // fixed values
@@ -15,7 +15,7 @@ function parseJSON(filename: string) {
 }
 
 function stringifyCSV(data: RawData) {
-  var result = csv.stringify(data.timestamps, {
+  var result = stringify(data.timestamps, {
     quote: true,
     columns: ['action', 'date', 'time', 'file'],
   })
@@ -67,3 +67,5 @@ class Data {
 }
 
 const data = new Data(config.json)
+data.print('json')
+data.print('csv')
