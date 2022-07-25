@@ -47,7 +47,23 @@ const allHeartbeats: Heartbeat[] = data.days.reduce((acc, day) => {
   return acc
 }, [])
 
+/**
+ * get all modtree heartbeats
+ */
 const modtreeHeartbeats = allHeartbeats.filter((x) => x.project === 'modtree')
 
-const res = modtreeHeartbeats
-console.log(res.map((x) => x.project))
+/**
+ * get all entities
+ */
+const entities = Array.from(new Set(modtreeHeartbeats.map((h) => h.entity)))
+
+const entitiesWithTimes = entities.map((entity) => {
+  return {
+    entity,
+    timestamps: modtreeHeartbeats
+      .filter((h) => h.entity === entity)
+      .map(({ time, is_write }) => ({ time, is_write })),
+  }
+})
+
+console.log(entitiesWithTimes)
