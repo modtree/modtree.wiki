@@ -4,7 +4,8 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "build": "ts-node analyze.ts"
+    "build": "ts-node analyze.ts",
+    "dev": "ts-node waka.ts"
   },
   "dependencies": {
     "csv-parse": "^5.2.2",
