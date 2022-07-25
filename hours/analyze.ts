@@ -5,6 +5,8 @@ import { parse } from 'csv-parse/sync'
 import type { RawData, Timestamp, DataType } from './types'
 import { hasTimestamp } from './utils/same-elements'
 
+const preview = (arr: any[]) => console.log(arr.slice(0, 2))
+
 // fixed values
 const config = {
   json: path.resolve(__dirname, 'khang.json'),
@@ -33,16 +35,7 @@ function retrieveData() {
    * read both JSON and CSV
    */
   const json = parseJSON(config.json)
-  const csvTimestamps = parseCSV(config.csv)
-  json.timestamps.forEach((ts) => {
-    if (!hasTimestamp(csvTimestamps, ts)) {
-      csvTimestamps.push(ts)
-    }
-  })
-  return new Data({
-    ...json,
-    timestamps: csvTimestamps,
-  })
+  return new Data(json)
   /**
    * add new records from JSON to CSV
    */
@@ -117,9 +110,25 @@ class Data {
 }
 
 const data = retrieveData()
-data.summarize()
 
-data.save('json')
-data.save('csv')
+/**
+ * extract unique files
+ */
+const unique = (arr: string[]): string[] => Array.from(new Set(arr))
+const allFiles = data.timestamps
+  .filter((t) => t.file.includes('modtree'))
+  .map((t) => t.file)
+const files = unique(allFiles).slice(0, 1)
 
-retrieveData()
+const filesWithTimestamps = files.map((f) => {
+  return {
+    file: f,
+    timestamps: data.timestamps
+      .filter((t) => t.file === f)
+      .map((t) => {
+        console.log(t.date, t.time)
+        const date = new Date(`${t.date} ${t.time}`)
+        console.log(date.getTime() / 1000)
+      }),
+  }
+})
